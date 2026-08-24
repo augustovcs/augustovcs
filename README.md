@@ -1,4 +1,6 @@
-<img width="1700" height="460" alt="github-header-banner" src="https://github.com/user-attachments/assets/382493c2-e00d-4b76-8306-e0e2b9ade345" />
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" alt="Animation">
+</p>
 
 ![](https://raw.githubusercontent.com/augustovcs/augustovcs/output/snake.svg)
 
@@ -16,11 +18,6 @@
 
 ## Github Contributions
 ![](https://github-readme-activity-graph.vercel.app/graph?username=augustovcs&radius=16&theme=tokyo-night&area=true&order=5&hide_border=true&hide_title=false&bg_color=040f0f)
-
----
-## My streak!
-![](https://streak-stats.demolab.com/?user=augustovcs&locale=en&mode=daily&theme=blue-green&hide_border=false&border_radius=5&order=3)
-
 ---
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
