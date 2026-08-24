@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" alt="Animation">
+  <img
+    src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif"
+    alt="Animation"
+  />
 </p>
-
-![](https://raw.githubusercontent.com/augustovcs/augustovcs/output/snake.svg)
 
 # 💫 About Me:
 💡 I specialize in building robust and scalable applications using:<br>• C# & .NET Core<br>• ASP.NET & MAUI (cross-platform UI & internal tooling)<br>• PostgreSQL (database architecture & optimization)<br>• Python (automation & data manipulation)<br><br>🔧 I love working behind the scenes — crafting APIs, managing data flow, and designing solid system logic.<br><br>🚀 Currently building tools that boost productivity and bring real value to users.<br><br>🧠 Always learning. Always building. Always shipping.<br><br>📬 Let’s connect and create something meaningful!
