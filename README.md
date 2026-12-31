@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284145-bf2c01a8-c448-4f1a-b911-996024c84606.gif" />
+  <img width="1600" height="500" alt="readme-banner" src="https://github.com/user-attachments/assets/d6cdb84f-97cd-4e23-8358-24ad55915ec2" />
 </p>
 
 # 💫 About Me:
