@@ -5,14 +5,6 @@
 # 💫 About Me:
 💡 I'm an AI Engineer putting generative AI into production, and building the software around it:<br>• AI agents with tool calling, MCP and orchestration<br>• RAG pipelines with embeddings and vector databases<br>• .NET Core, Python and TypeScript<br>• PostgreSQL (database architecture & optimization)<br><br>🔧 I love working behind the scenes: crafting APIs, managing data flow, and designing solid system logic.<br><br>🚀 Currently building AI agents and automations that run inside real business operations.<br><br>📚 Studying system design, one chapter at a time.<br><br>🧠 Always learning. Always building. Always shipping.<br><br>📬 Let’s connect and create something meaningful!
 
-
-## 🌐 Socials:
-<p>
-  <a href="https://www.linkedin.com/in/joaoaugustoviegas08/"><img width="180" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nI2ZmZmZmZic%2BPHBhdGggZD0nTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NVY5aDMuNTd2MTEuNDV6Jy8%2BPC9zdmc%2B"></a>
-  &nbsp;
-  <a href="https://medium.com/@augustoviegascs"><img width="169" alt="Medium" src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"></a>
-</p>
-
 # 💻 Tech Stack:
 
 ### 🤖 AI
