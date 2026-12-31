@@ -13,7 +13,7 @@ I put generative AI into production and build the software around it. Today I wo
 I care about the whole path: the data an agent reads, the tools it can call, what happens when it fails, and what it costs to run.
 
 ```mermaid
-flowchart LR
+flowchart TD
   D["Company data"] --> R["RAG<br/>embeddings + vector DB"]
   R --> A["Agents<br/>tool calling + MCP"]
   A --> S["ERPs, APIs, servers"]
